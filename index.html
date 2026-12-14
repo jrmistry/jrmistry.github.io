@@ -1,549 +1,232 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <!-- Required meta tags -->
-    <title>Jaydeep Mistry</title>
-    <meta name="Keywords"
-        content="HTML, CSS, Javascript, GitHub, Personal Website, Jupyter Notebooks, Jaydeep Mistry, GIS, data analyst, data science">
-    <meta name="Description"
-        content="The personal website of Jaydeep Mistry.">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
-        integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-
-    <style>
-        body {
-            position: relative;
-        }
-
-        .pt-cell {
-            padding-top: 128px;
-        }
-
-        .pb-cell {
-            padding-bottom: 128px;
-        }
-
-        .site-header {
-            background-color: rgba(255, 255, 255, 0.85) !important;
-        }
-
-        @media (min-width: 768px) {
-            .card-columns {
-                column-count: 2;
-            }
-        }
-
-        @media (min-width: 992px) {
-            .card-columns {
-                column-count: 3;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jaydeep Mistry | Maps, data, and software</title>
+  <meta name="description" content="Explore Jaydeep Mistry’s work on roof labeling, computer-generated aerial images, U.S. elevation data, and solar monitoring in an interactive notebook.">
+  <link rel="icon" href="assets/orbit.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+  <script defer src="assets/examples.js"></script>
 </head>
-
-<body data-spy="scroll" data-target="#navbar" data-offset="50" class="text-monospace">
-
-    <nav id="navbar" class="navbar navbar-expand-lg navbar-light bg-light fixed-top site-header">
-        <div class="container">
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <a class="navbar-brand" href="#">Jaydeep Mistry</a>
-
-            <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
-                <ul class="navbar-nav nav">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#cell-location">Location</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#cell-skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#cell-experiences">Experiences</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#cell-education">Education</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#cell-contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <div data-target="#navbar" class="container">
-        <div id="cell-description" class="pt-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [0]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body">
-                            <div>
-                                <a class="text-info font-italic"># Hello World! Welcome to my website.</a>
-                            </div>
-                            <div>
-                                <a class="text-success">from</a> humans <a class="text-success">import</a>
-                                Jaydeep_Mistry
-                            </div>
-                            <div>
-                                Jaydeep_Mistry.describe()
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [0]:
-                </div>
-                <div class="media-body">
-                    <div class="row">
-                        <div class="col-md-8">
-                            <div id="output_description">
-
-                            </div>
-                            <p>
-                                
-                            </p>
-                        </div>
-                        <div class="col col-md-4">
-                            <img src="assets/2034-linkedin-profile-picture.jpeg" alt="Picture of Jaydeep's Face"
-                                class="img-thumbnail">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div id="cell-location" class="pt-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [1]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body">
-                            <div>
-                                Jaydeep_Mistry.location.plot()
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [1]:
-                </div>
-                <div class="media-body">
-                    <div id="output_location" class="container-fluid p-0" height="500px" ></div>
-                    <!-- <iframe class="container-fluid p-0" height="500px" frameborder="0" scrolling="no"
-                        src="https://chart-studio.plot.ly/~jrmistry/134.embed?link=false&modebar=true"></iframe> -->
-                </div>
-            </div>
-        </div>
-
-        <div id="cell-skills" class="pt-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [2]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body">
-                            <div>
-                                Jaydeep_Mistry.skills.plot()
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [2]:
-                </div>
-                <div class="media-body">
-                    <div id="output_skills" class="container-fluid p-0" height="500px" ></div>
-                    <!-- <iframe class="col" height="420px" frameborder="0" scrolling="no"
-                        src="https://chart-studio.plot.ly/~jrmistry/131.embed?link=false&modebar=false"></iframe> -->
-                </div>
-            </div>
-        </div>
-
-        <div id="cell-experiences" class="pt-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [5]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body">
-                            <div>
-                                Jaydeep_Mistry.experiences()
-                            </div>
-                            <div>
-                                <a class="text-info font-italic"># You can filter the cards below!</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [5]:
-                </div>
-                <div class="media-body">
-                    <div class="mb-2">
-
-                        <div id="experience_filters" class="btn-group-toggle" data-toggle="buttons">
-                            Filters:
-                        </div>
-                    </div>
-
-                    <div id="experience-cards" class="card-columns">
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div id="cell-education" class="pt-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [3]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body">
-                            <div>
-                                Jaydeep_Mistry.education()
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [3]:
-                </div>
-                <div class="media-body">
-
-                </div>
-            </div>
-            <div style="margin-left: 78px;">
-                <div class="table-responsive">
-                    <table class="table table-striped">
-                        <thead>
-                            <tr>
-                                <th scope="col">#</th>
-                                <th scope="col">Subject</th>
-                                <th scope="col">Degree</th>
-                                <th scope="col">School</th>
-                                <th scope="col">Year</th>
-                            </tr>
-                        </thead>
-                        <tbody id="education_table_rows">
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-
-        <div id="cell-contact" class="pt-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [4]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body text-break">
-                            <div>
-                                Jaydeep_Mistry.contact()
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [4]:
-                </div>
-                <div class="media-body">
-                    <div class="table-responsive-xl">
-                        <table class="table ">
-                            <thead>
-                                <tr>
-                                    <th scope="col">Priority</th>
-                                    <th scope="col">Logo</th>
-                                    <th scope="col">URL</th>
-                                </tr>
-                            </thead>
-                            <tbody id="contacts_table_rows">
-                            </tbody>
-                        </table>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div id="cell-disclaimer" class="pt-cell pb-cell bg-white">
-            <div class="media">
-                <div class='ml-2 mr-2 text-primary'>
-                    In [6]:
-                </div>
-                <div class="media-body">
-                    <div class="card bg-light">
-                        <div class="card-body">
-                            <div>
-                                Jaydeep_Mistry.website.info()
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="media mt-3">
-                <div class='mr-2 text-danger'>
-                    Out [6]:
-                </div>
-                <div class="media-body">
-                    <div class="card text-white bg-dark">
-                        <div class="card-body">
-                            <p class="card-text text-break">
-                            <pre class="text-white">
-<div class="text-danger">Not a real notebook or kernel</div>
-Website made by © <a href="https://www.linkedin.com/in/jaydeep-mistry/" target="_blank">Jaydeep Mistry</a>
-Made to resemble <a href="https://jupyter.org/" target="_blank">Jupyter Notebooks</a>
-
-Hosted on <a href="https://github.com/jrmistry/jrmistry.github.io/" target="_blank">GitHub Pages</a>
-Styled using <a href="https://getbootstrap.com/" target="_blank">Bootstrap</a></pre>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+<body>
+  <a class="skip" href="#cell-description">Skip to the notebook</a>
+  <header>
+    <div class="wrap bar">
+      <button class="menu" aria-expanded="false" aria-controls="contents" aria-label="Notebook contents" data-icon="menu"></button>
+      <a class="brand" href="#cell-description"><img width="36" height="38" alt="" src="assets/orbit.svg">Jaydeep_Mistry<span>.ipynb</span></a>
+      <div class="social">
+        <a href="https://github.com/jrmistry" aria-label="GitHub" data-icon="github"><span>GitHub</span></a>
+        <a href="https://www.linkedin.com/in/jaydeep-mistry/" aria-label="LinkedIn" data-icon="linkedin"><span>LinkedIn</span></a>
+      </div>
     </div>
+  </header>
+  <div class="wrap layout">
+    <nav id="contents" aria-label="Notebook contents">
+      <h2 data-icon="list">Contents</h2>
+      <a href="#cell-description" data-icon="person" aria-current="location">About me</a>
+      <h3>Featured work</h3>
+      <a href="#roof-labeling" data-icon="shape">Roof labeling</a>
+      <a href="#aerial-imagery" data-icon="image">Synthetic imagery</a>
+      <a href="#elevation" data-icon="layers">U.S. elevation data</a>
+      <a href="#solar" data-icon="sun">Solar monitoring</a>
+      <a href="#other-work" data-icon="grid">More projects</a>
+      <h3>Background</h3>
+      <a href="#cell-skills" data-icon="code">Skills &amp; location</a>
+      <a href="#cell-experiences" data-icon="brief">Experience</a>
+      <a href="#cell-education" data-icon="cap">Education</a>
+      <a href="#cell-contact" data-icon="mail">Contact</a>
+    </nav>
+    <main>
+      <details class="cell" id="cell-description" open>
+        <summary><code><b>from</b> humans <b>import</b> Jaydeep_Mistry<br>jaydeep = Jaydeep_Mistry()<br>jaydeep.<em>describe</em>()</code></summary>
+        <div class="output intro">
+          <div>
+            <h1>Jaydeep Mistry</h1>
+            <p class="lead">I build tools that turn maps and data into working software.</p>
+            <p>At <strong>Artemis Power</strong> (formerly Monalee), I built tools that help people understand rooftops, design solar systems, and track how much electricity they produce.</p>
+            <a class="location" href="#cell-location" data-icon="pin">Toronto, Canada</a>
+          </div>
+          <div class="portrait"><img src="assets/2034-linkedin-profile-picture.jpeg" alt="Jaydeep Mistry" width="1215" height="1215"></div>
+        </div>
+      </details>
 
-    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+      <details class="cell" id="roof-labeling" open>
+        <summary><code>jaydeep.<em>show_project</em>(<s>"roof_labeling"</s>)</code></summary>
+        <div class="output project">
+          <h2>Roof labeling app</h2>
+          <figure id="editor">
+            <div class="frame">
+              <div class="scene" id="roof-scene">
+                <img src="assets/house.webp" width="1536" height="1024" alt="Overhead view of a fictional house with an L-shaped roof">
+                <svg viewBox="0 0 1000 667" aria-hidden="true" id="outline"></svg>
+                <div class="vertices"></div>
+                <button class="layers" aria-pressed="true" data-icon="layers">Outline</button>
+              </div>
+              <div class="tools">
+                <button id="draw" data-icon="shape">Draw</button>
+                <button id="reset" data-icon="reset">Reset</button>
+                <button id="approve" class="primary" data-icon="tick">Approve</button>
+              </div>
+            </div>
+            <figcaption aria-live="polite" id="roof-help">Example image. Drag a corner or use the arrow keys.</figcaption>
+          </figure>
+          <div class="story">
+            <p>Before a computer can learn to spot a roof, it needs examples. I built an app where people trace the edges of roofs in aerial photos.</p>
+            <p>Reviewers can correct the outlines and approve them for training. If two people open the same photo, the app protects the first person’s edits.</p>
+            <details class="technical">
+              <summary>How I built it</summary>
+              <p>I made nearby corners snap together and flagged gaps in the outlines. I added a way to recover edits after a connection failed.</p>
+              <p>I also built a tool to find duplicate images across projects. I grouped the remaining images into batches of 500.</p>
+              <p>I exported approved shapes in two file formats, COCO and Datumaro. Other tools can use these files to train a model.</p>
+            </details>
+          </div>
+        </div>
+      </details>
 
-    <!-- Optional JavaScript -->
-    <script>
-        function filterSelection(tag) {
-            var card, cards, index, alreadyHidden;
-            cards = document.getElementsByClassName("card-experience");
+      <details class="cell" id="aerial-imagery" open>
+        <summary><code>jaydeep.<em>show_project</em>(<s>"synthetic_imagery"</s>)</code></summary>
+        <div class="output project">
+          <h2>Synthetic aerial images</h2>
+          <figure>
+            <div class="frame">
+              <canvas id="district" width="1200" height="800" role="img" aria-label="Fictional neighborhood with houses, gardens, and streets"></canvas>
+              <div class="tools">
+                <button id="generate" data-icon="reset">Generate</button>
+                <button id="labels" aria-pressed="false" data-icon="layers">Roof labels</button>
+              </div>
+            </div>
+            <figcaption id="district-help" aria-live="polite"></figcaption>
+          </figure>
+          <div class="story">
+            <p>I wrote software that creates houses and shows them from above. Because the software builds each roof, it knows exactly which parts of the image belong to it.</p>
+            <p>I generated 100 labeled scenes to test how well computers recognize roofs. I also made a catalog of 625 houses with matching roof plans.</p>
+            <details class="technical">
+              <summary>How I built it</summary>
+              <p>I used a number called a seed to repeat a design. The same seed recreates the floor plan, outer walls, and roof.</p>
+              <p>Computer vision helps software interpret images. I trained a small computer vision model to identify roof sections. A larger model did better in my tests, but the existing method still performed best.</p>
+            </details>
+          </div>
+        </div>
+      </details>
 
-            for (index = 0; index < cards.length; index++) {
-                card = cards[index];
-                alreadyHidden = card.classList.contains("d-none");
+      <details class="cell" id="elevation" open>
+        <summary><code>jaydeep.<em>show_project</em>(<s>"us_elevation"</s>)</code></summary>
+        <div class="output project">
+          <h2>U.S. elevation data</h2>
+          <figure>
+            <div class="frame">
+              <div id="terrain">
+                <canvas id="heights" width="1200" height="800" role="img" aria-label="Illustration of laser measurements across a roof and the surrounding ground"></canvas>
+                <div id="regions" role="group" aria-label="Select an example region"></div>
+              </div>
+              <div class="tools" id="views" role="group" aria-label="Elevation view">
+                <button aria-pressed="false">Map</button>
+                <button aria-pressed="true">Points</button>
+                <button aria-pressed="false">Ground</button>
+                <button aria-pressed="false">Surface</button>
+              </div>
+            </div>
+            <figcaption aria-live="polite" id="elevation-help"></figcaption>
+          </figure>
+          <div class="story">
+            <p>LiDAR measures distance with pulses of laser light. A survey can show how high rooftops and trees stand above the ground.</p>
+            <p>I built a tool to search a nationwide catalog of U.S. surveys. I also built an API, a way for programs to exchange data. Other tools can use it to request heights for a specific area.</p>
+            <details class="technical">
+              <summary>How I built it</summary>
+              <p>I started with a national overview. When someone selects an area, the service looks up the surveys that cover it.</p>
+              <p>I aligned the ground and surface measurements on the same grid. This lets software subtract ground height from roof height at each point.</p>
+              <p>I saved processed data so nearby requests can reuse it. I also added tests for missing measurements.</p>
+            </details>
+          </div>
+        </div>
+      </details>
 
-                if ((tag == "card-all") || (card.classList.contains(tag))) {
-                    if (alreadyHidden) {
-                        card.classList.remove("d-none");
-                    };
-                } else {
-                    if (!alreadyHidden) {
-                        card.classList.add("d-none");
-                    };
-                };
-            };
-        };
+      <details class="cell" id="solar" open>
+        <summary><code>jaydeep.<em>show_project</em>(<s>"solar_monitoring"</s>)</code></summary>
+        <div class="output project">
+          <h2>Solar panel monitoring</h2>
+          <figure>
+            <div class="frame solar-frame">
+              <div class="roof-photo"><div id="panels" role="group" aria-label="Choose a solar panel"></div></div>
+              <div class="chart-title" aria-live="polite"></div>
+              <div id="readings"></div>
+            </div>
+            <figcaption>Example readings in kilowatt-hours (kWh), a unit of energy.</figcaption>
+          </figure>
+          <div class="story">
+            <p>A solar system can look healthy even when one panel produces less electricity than the others. I wrote software that collects individual panel readings from monitoring websites.</p>
+            <p>I compared past readings from three platforms with our records. I built a dashboard to show how solar output changes with the seasons.</p>
+            <details class="technical">
+              <summary>How I built it</summary>
+              <p>I programmed a browser to read each panel’s output. I combined those readings with site totals from an API. Collecting data from web pages this way is called web scraping.</p>
+              <p>I ran several collection jobs at once. When I imported older records, I kept existing readings and logged each change so I could reverse it.</p>
+            </details>
+          </div>
+        </div>
+      </details>
 
-        let requestURL = "https://jrmistry.github.io/assets/profile.json";
-        let request = new XMLHttpRequest();
-        request.open('GET', requestURL);
-        request.responseType = 'json';
-        request.send();
+      <details class="cell" id="other-work" open>
+        <summary><code>jaydeep.<em>more_projects</em>()</code></summary>
+        <div class="output">
+          <h2>More projects at Artemis Power</h2>
+          <div class="notes">
+            <article><h3 data-icon="home">3D roof models</h3><p>I tested how to turn the outline of a building into a roof model. I used height measurements to place the ridges and excluded nearby trees.</p></article>
+            <article><h3 data-icon="image">Drone imagery</h3><p>I tested whether drone images lined up with known points on the ground. I added a way to reject images that missed part of a property.</p></article>
+            <article><h3 data-icon="layers">Map alignment</h3><p>I compared aerial photos and elevation data at 21 sites. I measured how far the same roof edge appeared to move when I switched views.</p></article>
+            <article><h3 data-icon="chart">Team reports</h3><p>I built reports that separate the number of images people labeled from the number they reviewed. Team leads can compare the results each week.</p></article>
+          </div>
+        </div>
+      </details>
 
-        request.onload = function () {
-            const data = request.response;
+      <details class="cell" id="cell-skills" open>
+        <summary><code>jaydeep.<em>skills</em>()</code></summary>
+        <div class="output" id="cell-location">
+          <h2>Skills &amp; location</h2>
+          <p data-icon="pin">Toronto, Ontario, Canada · Remote</p>
+          <dl>
+            <dt>Data engineering</dt><dd>Python, pandas, AWS, FME</dd>
+            <dt>Mapping</dt><dd>ArcGIS, GeoPandas, spatial databases</dd>
+            <dt>Web development</dt><dd>Interactive maps, dashboards, APIs</dd>
+          </dl>
+        </div>
+      </details>
 
-            // Description
-            var oc_description_text, oc_description;
-            oc_description = document.querySelector('#output_description');
-            oc_description_text = document.createElement("p");
-            oc_description_text.innerHTML = "Jaydeep Mistry is a dedicated friend, a persistent programmer, and a problem solver. He has competed in various app challenges, presented his work at recognized conferences, and earned the respect of his peers through his creative solutions.";
-            oc_description.appendChild(oc_description_text);
+      <details class="cell" id="cell-experiences" open>
+        <summary><code>jaydeep.<em>experiences</em>()</code></summary>
+        <div class="output">
+          <h2>Earlier experience</h2>
+          <div class="filters" role="group" aria-label="Filter earlier experience"></div>
+          <p id="count" role="status"></p>
+          <div id="archive"></div>
+        </div>
+      </details>
 
-            // Skills
-            oc_skills = document.getElementById('output_skills');
-            var skills_plot_data = [{
-                type: "sunburst",
-                labels: ["Jaydeep", "Data Engineering", "Python", "Pandas", "AWS", "FME", "GIS", "Geo Databases", "ArcGIS", "GeoPandas", "Web Dev", "Web Apps", "Dashboards", "Bootstrap"],
-                parents: ["", "Jaydeep", "Data Engineering", "Data Engineering", "Data Engineering", "Data Engineering", "Jaydeep", "GIS", "GIS", "GIS", "Jaydeep", "Web Dev", "Web Dev", "Web Dev"],
-                values: [0, 0, 8, 8, 2, 2, 0, 8, 4, 6, 0, 6, 8, 6],
-                outsidetextfont: { size: 20, color: "#377eb8" },
-                leaf: { opacity: 0.4 },
-                marker: { line: { width: 2 } },
-            }];
+      <details class="cell" id="cell-education" open>
+        <summary><code>jaydeep.<em>education</em>()</code></summary>
+        <div class="output">
+          <h2>Education</h2>
+          <div id="degrees"></div>
+        </div>
+      </details>
 
-            var skills_plot_layout = {
-                margin: { l: 0, r: 0, b: 0, t: 0 },
-                hovermode: false,
-            };
+      <details class="cell" id="cell-contact" open>
+        <summary><code>jaydeep.<em>contact</em>()</code></summary>
+        <div class="output">
+          <h2>Get in touch</h2>
+          <div id="contacts"></div>
+        </div>
+      </details>
 
-            var skills_plot_config = {
-                responsive: true,
-                modeBarButtonsToRemove: [
-                    "toImage", 
-                    "toggleHover"
-                ]
-            };
-
-            Plotly.newPlot(oc_skills, skills_plot_data, skills_plot_layout, skills_plot_config);
-
-            // Location
-            oc_location = document.getElementById('output_location');
-
-            var location_plot_data = [{
-                type: 'scattermapbox',
-                lat: ['43.77656'],
-                lon: ['-79.34410'],
-                mode: 'markers',
-                marker: {
-                    size: 14,
-                    color: 'red',
-                },
-                opacity: 0.8,
-                text: ['Toronto'],
-                textposition: "bottom right"
-            }];
-
-            var location_plot_layout = {
-                autosize: true,
-                hovermode: 'closest',
-                mapbox: { style: "open-street-map", center: { lat: 43.776, lon: -79.344 }, zoom: 9 },
-                margin: { r: 0, t: 50, b: 0, l: 0 },
-                title: {
-                    text: 'Toronto, Ontario, Canada; Remote',
-                }
-            };
-
-            var location_plot_config = {
-                responsive: true,
-                modeBarButtonsToRemove: [
-                    "toImage",
-                    "select2d",
-                    "lasso2d",
-                    "toggleHover"
-                ]
-            };
-
-            Plotly.newPlot(oc_location, location_plot_data, location_plot_layout, location_plot_config);
-
-            // Education
-            data['education'].forEach(rowItems => {
-                var table, row, rowCell, rowCellItem;
-                table = document.querySelector("#education_table_rows");
-                row = document.createElement("tr");
-
-                row.innerHTML = `
-                <th scope="row">${rowItems["index"]}</th>
-                <td scope="row">${rowItems["subject"]}</td>
-                <td scope="row">${rowItems["degree"]}</td>
-                <td scope="row">${rowItems["school"]}</td>
-                <td scope="row">${rowItems["year"]}</td>
-                `;
-
-                table.appendChild(row);
-            });
-
-            // Contacts
-            data['contacts'].forEach(rowItems => {
-                var table, row;
-                table = document.querySelector("#contacts_table_rows");
-                row = document.createElement("tr");
-
-                row.innerHTML = `
-                <th scope="row">${rowItems["index"]}</th>
-                <td><a href="${rowItems["href"]}" target="_blank"><i class="${rowItems["fab-class"]}"></i></a></td>
-                <td><a href="${rowItems["href"]}" target="_blank" class="text-break">${rowItems["text"]}</a></td>
-                `;
-
-                table.appendChild(row);
-            });
-
-            // Experiences
-            //// Tags
-            data['experiences']['tags'].forEach(rowItems => {
-                var label = document.createElement("label");
-                label.setAttribute("class", "btn btn-outline-primary border-0 mb-2");
-
-                var checkedState = '';
-                if (rowItems['tag'] == "card-highlights") {
-                    label.classList.add("active");
-                    checkedState = 'checked';
-                }
-
-                label.innerHTML = `
-                <input id="${"filter_" + rowItems["text"]}" 
-                       type="radio"
-                       name="options"
-                       onclick="filterSelection('${rowItems["tag"]}')"
-                ${checkedState}>${rowItems["text"]}`;
-
-                document.getElementById("experience_filters").appendChild(label);
-            });
-
-            //// Cards
-            data['experiences']['cards'].forEach(rowItems => {
-                var img = ``;
-                if (rowItems["img"] != "") {
-                    img = `<img src="${rowItems["img"]}" class="card-img-top" alt="">`;
-                };
-
-                var url = ``;
-                if (rowItems["url"] != "") {
-                    url = `<a href="${rowItems["url"]}" target="_blank" class="card-link"><i class="fas fa-external-link-alt"></i></a>`;
-                };
-
-                var card = document.createElement("div");
-                card.setAttribute("class", "card card-experience " + rowItems["tags"]);
-
-                if (!(card.classList.contains('card-highlights'))) {
-                    card.classList.add('d-none');
-                }
-
-                card.innerHTML = `
-                ${img}
-                <div class="card-body">
-                    <h5 class="card-title">${rowItems["title"]}</h5>
-                    <h6 class="card-subtitle mb-2 text-muted">${rowItems["subtitle"]}</h6>
-                    <p class="card-text">${rowItems["body"]}</p>
-                </div>
-                <div class="card-footer text-right">
-                    <small class="text-muted">${rowItems["date"]} | ${rowItems["location"]}</small>
-                    ${url}
-                </div>`;
-
-                if (rowItems["title"] != "") {
-                    document.getElementById("experience-cards").appendChild(card);
-                };
-            });
-        };
-    </script>
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
-        integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
-        integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
-        crossorigin="anonymous"></script>
+      <details class="cell" id="cell-disclaimer" open>
+        <summary><code>jaydeep.website.<em>info</em>()</code></summary>
+        <footer class="output">
+          <p>I designed this site to look like a <a href="https://jupyter.org/">Jupyter Notebook</a>. It does not run Python code. I created these examples for this site with fictional properties and sample data.</p>
+          <p>© Jaydeep Mistry · <a href="https://github.com/jrmistry/jrmistry.github.io/">GitHub Pages</a></p>
+        </footer>
+      </details>
+    </main>
+  </div>
 </body>
-
 </html>
