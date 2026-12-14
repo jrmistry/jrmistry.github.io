@@ -210,7 +210,7 @@
                 "location": "Waterloo, ON, Canada",
                 "img": "assets/imgs/Map_Global_Connections_2.png",
                 "url": "https://www.linkedin.com/posts/jaydeep-mistry_masters-geography-activity-6638151914104205312-B0fU",
-                "tags": "card-highlights card-projects card-python card-gis"
+                "tags": "card-highlights card-projects card-gis"
             },
             {
                 "title": "How to create diverging stacked bar charts",
@@ -234,7 +234,7 @@
             },
             {
                 "title": "Growth of the ECCE App Challenge",
-                "subtitle": "Esri Canada Centre of Excellence",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
                 "body": "I wrote about my experience in the ECCE App Challenge and how the competition grew.",
                 "date": "Dec 2019",
                 "location": "Toronto, ON, Canada",
@@ -253,23 +253,23 @@
                 "tags": "card-blog card-volunteering card-data-science"
             },
             {
-                "title": "App Pitch Presentation",
-                "subtitle": "Esri Inc. User Conference",
-                "body": "I presented my app, SMART, at the Esri International User Conference.",
+                "title": "Presenting SMART at the Esri User Conference",
+                "subtitle": "Esri User Conference",
+                "body": "I presented SMART, the app my team built, at the Esri User Conference in San Diego.",
                 "date": "Jul 2019",
-                "location": "San Diego, Ca, USA",
+                "location": "San Diego, CA, USA",
                 "img": "",
-                "url": "https://twitter.com/jevandusen/status/1148394236494192642?s=20",
+                "url": "https://ecce.esri.ca/main-blog/2019/07/23/education-and-research-esri-uc-2019/",
                 "tags": "card-conference card-volunteering"
             },
             {
                 "title": "First place in the ECCE App Challenge",
-                "subtitle": "Esri Canada Center of Excellence",
-                "body": "I built SMART to show people how a proposed development can look in their neighborhood. The app places a virtual building over a real view.",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
+                "body": "I led engineering for SMART, our team’s winning app. It uses augmented reality to show people how a proposed building could look in their neighborhood.",
                 "date": "Jul 2019",
                 "location": "Waterloo, ON, Canada",
                 "img": "https://pbs.twimg.com/media/EAVo3mSWkAAeg5W?format=jpg&name=4096x4096",
-                "url": "https://twitter.com/Jaydeep__Mistry/status/1151222423825653760?s=20",
+                "url": "https://esricanada-ce.github.io/appchallenge/2019/teams/uw/SpectaculAR/",
                 "tags": "card-highlights card-projects card-gis"
             },
             {
@@ -323,7 +323,7 @@
                 "tags": "card-conference"
             },
             {
-                "title": "How we made an AR App in 5 days",
+                "title": "How we made an augmented reality app in five days",
                 "subtitle": "ECCE Blog",
                 "body": "I wrote about how my team built an app in five days. We used Esri tools to add virtual objects to a real view.",
                 "date": "Apr 2019",
@@ -336,7 +336,7 @@
                 "title": "Machine Learning for Geospatial Data Workshop #2",
                 "subtitle": "UW Geospatial Club",
                 "body": "I taught more than 30 students how to train a computer to classify aerial images.",
-                "date": " Feb 2019",
+                "date": "Feb 2019",
                 "location": "University of Waterloo",
                 "img": "assets/imgs/ML_for_Geospatial_Data_2.png",
                 "url": "https://www.kaggle.com/jcarrillo/machine-learning-for-geospatial-data-workshop-2a",
@@ -346,7 +346,7 @@
                 "title": "Machine Learning for Geospatial Data Workshop #1",
                 "subtitle": "UW Geospatial Club",
                 "body": "I taught more than 30 students how to find patterns in location data with machine learning.",
-                "date": " Feb 2019",
+                "date": "Feb 2019",
                 "location": "University of Waterloo",
                 "img": "assets/imgs/ML_for_Geospatial_Data_1.png",
                 "url": "https://www.kaggle.com/jrmistry/uwgeo-club-ml-for-vector-geodata-workshop-1",
@@ -374,7 +374,7 @@
             },
             {
                 "title": "Second place in the ECCE App Challenge",
-                "subtitle": "Esri Canada Center of Excellence",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
                 "body": "I built a web app that showed rising sea levels in Vancouver on a 3D map.",
                 "date": "Feb 2018",
                 "location": "Waterloo, ON, Canada",
@@ -384,7 +384,7 @@
             },
             {
                 "title": "Second place in the ECCE App Challenge",
-                "subtitle": "Esri Canada Center of Excellence",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
                 "body": "I built a web app that helped people find alternatives to driving to work.",
                 "date": "Feb 2017",
                 "location": "Waterloo, ON, Canada",
