@@ -122,7 +122,7 @@
             },{
                 "title": "Data Engineer",
                 "subtitle": "BlueDot",
-                "body": "Working full-time for BlueDot to build their mobility data products which are based on our big data geospatial systems that analyze movement of people globally",
+                "body": "I built data tools at BlueDot to study how people move around the world.",
                 "date": "Dec 2020",
                 "location": "Toronto, Canada",
                 "img": "",
@@ -131,7 +131,7 @@
             },{
                 "title": "Data Analyst",
                 "subtitle": "Flatten.ca",
-                "body": "Consulting for Flatten.ca non-profit organization to help them perform quality control, analytics, and research with their COVID-19 symptoms survey designed for Canada and for Somalia",
+                "body": "I helped a nonprofit review and analyze COVID-19 symptom surveys from Canada and Somalia.",
                 "date": "Jul 2020",
                 "location": "Canada",
                 "img": "assets/imgs/flatten_surveys.png",
@@ -140,16 +140,16 @@
             },{
                 "title": "GIS Data Analyst",
                 "subtitle": "Climate Risk Research Group (CRRG)",
-                "body": "Part-time consulting for the CRRG from the University of Waterloo to perform analysis related to climate change, sea-level rise, coastal erosion, global tourism, and COVID-19",
+                "body": "I analyzed data on climate change, rising seas, coastal erosion, global tourism, and COVID-19.",
                 "date": "Jun 2020",
                 "location": "Canada",
                 "img": "",
                 "url": "https://uwaterloo.ca/climate-risk-research-group/",
                 "tags": "card-work card-gis card-data-science"
             },{
-                "title": "How Pandemics impact Tourism",
-                "subtitle": "Research paper maps and data viz",
-                "body": "A research paper for which I made maps visualizing the spread of COVID-19 via air travel.",
+                "title": "How pandemics affect tourism",
+                "subtitle": "Maps for a research paper",
+                "body": "I made maps for a research paper about the spread of COVID-19 through air travel.",
                 "date": "Apr 2020",
                 "location": "Canada",
                 "img": "assets/imgs/how_the_pandemic_impacts_tourism.jpeg",
@@ -158,7 +158,7 @@
             },{
                 "title": "COVID-19 Global Health Status Dashboard",
                 "subtitle": "ArcGIS Online Dashboard",
-                "body": "An AGOL dashboard made to highlight the health status proportion of COVID-19 cases per country",
+                "body": "I built a dashboard that compared the share of COVID-19 cases in each health category by country.",
                 "date": "Apr 2020",
                 "location": "Toronto, ON, Canada",
                 "img": "assets/imgs/jrmistry.github.io_COVID-19-Global-Health-Status-Dashboard.html.png",
@@ -167,7 +167,7 @@
             },{
                 "title": "COVID-19 Regional Health Tracker",
                 "subtitle": "ArcGIS Online Dashboard",
-                "body": "An AGOL dashboard made to highlight the COVID-19 cases for the smallest subdivisions of USA & Canada",
+                "body": "I built a dashboard that showed local COVID-19 case counts across the United States and Canada.",
                 "date": "Mar 2020",
                 "location": "Toronto, ON, Canada",
                 "img": "assets/imgs/jrmistry.github.io_COVID-19-Regional-Health-Tracker.html(iPad).png",
@@ -176,7 +176,7 @@
             },{
                 "title": "Simple Flight Simulator",
                 "subtitle": "3D GIS Project",
-                "body": "Made a simple flight simulator showing an airplane you can control that travels around the world!",
+                "body": "I built a flight simulator where you can fly a plane around a 3D globe.",
                 "date": "Mar 2020",
                 "location": "Toronto, ON, Canada",
                 "img": "assets/imgs/jrmistry.github.io_simple_flight_simulator.png",
@@ -185,7 +185,7 @@
             },{
                 "title": "GISinEd2020 Conference",
                 "subtitle": "Esri Canada",
-                "body": "Attended the GIS in Education conference to learn how to natively use Jupyter Notebooks in ArcGIS Pro",
+                "body": "I learned how to use Jupyter Notebooks in ArcGIS Pro at a conference for educators.",
                 "date": "Mar 2020",
                 "location": "Toronto, ON, Canada",
                 "img": "",
@@ -195,7 +195,7 @@
             {
                 "title": "Data Analyst Job Interview Notes",
                 "subtitle": "Python Notebook",
-                "body": "Shared some of the data visualization code that I had written for a job interview with the Toronto Police Services",
+                "body": "I shared the code I used to visualize data for an interview with the Toronto Police Service.",
                 "date": "Feb 2020",
                 "location": "Toronto, ON, Canada",
                 "img": "assets/imgs/TPS_Interview_Notebook.png",
@@ -203,19 +203,19 @@
                 "tags": "card-blog card-data-science card-gis"
             },
             {
-                "title": "Completed my Master in Geography",
+                "title": "Master’s degree in geography",
                 "subtitle": "University of Waterloo",
-                "body": "My research was to understand how government organizations collaborate together for software development on GitHub",
+                "body": "I studied how government organizations work together on software projects on GitHub.",
                 "date": "Feb 2020",
                 "location": "Waterloo, ON, Canada",
                 "img": "assets/imgs/Map_Global_Connections_2.png",
                 "url": "https://www.linkedin.com/posts/jaydeep-mistry_masters-geography-activity-6638151914104205312-B0fU",
-                "tags": "card-highlights card-projects card-python card-gis"
+                "tags": "card-highlights card-projects card-gis"
             },
             {
                 "title": "How to create diverging stacked bar charts",
                 "subtitle": "Python Notebook",
-                "body": "Wrote a Python notebook demonstrating how to create diverging stacked bar charts for sentiment analysis using Plotly",
+                "body": "I wrote a Python notebook that shows how to compare positive and negative responses in one chart.",
                 "date": "Jan 2020",
                 "location": "Waterloo, ON, Canada",
                 "img": "assets/imgs/Diverging_Stacked_Bar_Chart.png",
@@ -223,9 +223,9 @@
                 "tags": "card-blog card-data-science"
             },
             {
-                "title": "How to change plot data using Dropdowns",
+                "title": "How to update charts with drop-down menus",
                 "subtitle": "Python Notebook",
-                "body": "Wrote a Python notebook demonstrating how to change plot data using dropdowns in the Plotly data visualization library",
+                "body": "I wrote a Python notebook that shows how to change a chart with a drop-down menu in Plotly.",
                 "date": "Jan 2020",
                 "location": "Waterloo, ON, Canada",
                 "img": "assets/imgs/Plotly_Plot_With_Dropdown.png",
@@ -234,8 +234,8 @@
             },
             {
                 "title": "Growth of the ECCE App Challenge",
-                "subtitle": "Esri Canada Centre of Excellence",
-                "body": "I discuss my participation in the ECCE App Challenge and how much the competition size has grown over the years",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
+                "body": "I wrote about my experience in the ECCE App Challenge and how the competition grew.",
                 "date": "Dec 2019",
                 "location": "Toronto, ON, Canada",
                 "img": "https://ecce.esri.ca/wpecce/wp-content/uploads/2019/12/ECCE-App-Challenge-Number-of-Teams-Schools.png",
@@ -243,9 +243,9 @@
                 "tags": "card-blog card-gis"
             },
             {
-                "title": "Bespoke - Chatbot NLP Workshop",
+                "title": "Bespoke chatbot workshop",
                 "subtitle": "Toronto Machine Learning Summit (TMLS)",
-                "body": "Volunteered for the TMLS and helped organize an NLP Chatbot creation workshop with guests from Bespoke",
+                "body": "I helped organize a workshop where participants built a chatbot with guests from Bespoke.",
                 "date": "Nov 2019",
                 "location": "Toronto, ON, Canada",
                 "img": "",
@@ -253,29 +253,29 @@
                 "tags": "card-blog card-volunteering card-data-science"
             },
             {
-                "title": "App Pitch Presentation",
-                "subtitle": "Esri Inc. User Conference",
-                "body": "Attend the Esri International User Conference and present my app called SMART ",
+                "title": "Presenting SMART at the Esri User Conference",
+                "subtitle": "Esri User Conference",
+                "body": "I presented SMART, the app my team built, at the Esri User Conference in San Diego.",
                 "date": "Jul 2019",
-                "location": "San Diego, Ca, USA",
+                "location": "San Diego, CA, USA",
                 "img": "",
-                "url": "https://twitter.com/jevandusen/status/1148394236494192642?s=20",
+                "url": "https://ecce.esri.ca/main-blog/2019/07/23/education-and-research-esri-uc-2019/",
                 "tags": "card-conference card-volunteering"
             },
             {
-                "title": "Win the ECCE App Challenge",
-                "subtitle": "Esri Canada Center of Excellence",
-                "body": "Built an Augmented Reality app called SMART to visualize real-estate in AR for community engagement",
+                "title": "First place in the ECCE App Challenge",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
+                "body": "I led engineering for SMART, our team’s winning app. It uses augmented reality to show people how a proposed building could look in their neighborhood.",
                 "date": "Jul 2019",
                 "location": "Waterloo, ON, Canada",
                 "img": "https://pbs.twimg.com/media/EAVo3mSWkAAeg5W?format=jpg&name=4096x4096",
-                "url": "https://twitter.com/Jaydeep__Mistry/status/1151222423825653760?s=20",
+                "url": "https://esricanada-ce.github.io/appchallenge/2019/teams/uw/SpectaculAR/",
                 "tags": "card-highlights card-projects card-gis"
             },
             {
                 "title": "University of Waterloo Liaison",
                 "subtitle": "Commission for Environmental Cooperation (CEC)",
-                "body": "Attend the International CEC Conference to discuss environmental entrepreneurship and University partnerships",
+                "body": "I discussed environmental entrepreneurship and university partnerships at an international conference.",
                 "date": "Jun 2019",
                 "location": "Mexico City, CDMX, Mexico",
                 "img": "",
@@ -283,9 +283,9 @@
                 "tags": "card-projects card-volunteering"
             },
             {
-                "title": "Attend NeuroTechON",
+                "title": "NeuroTechON",
                 "subtitle": "Ontario Brain Institute",
-                "body": "Attend the first ever NeuroTechON conference where they showcased startups solving problems related to the human brain",
+                "body": "I attended a conference where startups presented their work on the human brain.",
                 "date": "Jun 2019",
                 "location": "Kitchener, ON, Canada",
                 "img": "",
@@ -293,9 +293,9 @@
                 "tags": "card-conference"
             },
             {
-                "title": "Attend TrueNorth2018",
+                "title": "True North conference",
                 "subtitle": "True North Conference",
-                "body": "Attend the TrueNorth conference to see how startups in Kitchener are using tech for civic good",
+                "body": "I learned how startups in Kitchener use technology to help their communities.",
                 "date": "Jun 2019",
                 "location": "Kitchener, ON, Canada",
                 "img": "",
@@ -303,9 +303,9 @@
                 "tags": "card-conference"
             },
             {
-                "title": "Attend OGPSummit2019",
+                "title": "Open Government Partnership Summit",
                 "subtitle": "Open Government Partnership Conference",
-                "body": "Attend the OGP Summit to see how governments worldwide are using Open Data and Open Government ideas for public good",
+                "body": "I learned how governments share public data and involve people in decisions.",
                 "date": "May 2019",
                 "location": "Kitchener, ON, Canada",
                 "img": "",
@@ -313,9 +313,9 @@
                 "tags": "card-conference"
             },
             {
-                "title": "Attend GOOD19",
+                "title": "Go Open Data Conference",
                 "subtitle": "Go Open Data Conference",
-                "body": "Attend the Go Open Data Conference to see how government leaders in Ontario are sharing and utilizing open data",
+                "body": "I learned how Ontario government leaders share public data.",
                 "date": "May 2019",
                 "location": "Toronto, ON, Canada",
                 "img": "",
@@ -323,9 +323,9 @@
                 "tags": "card-conference"
             },
             {
-                "title": "How we made an AR App in 5 days",
+                "title": "How we made an augmented reality app in five days",
                 "subtitle": "ECCE Blog",
-                "body": "Discussion of how my team and I made an Augmented Reality app using Esri's Runtime SDKs for AR/VR",
+                "body": "I wrote about how my team built an app in five days. We used Esri tools to add virtual objects to a real view.",
                 "date": "Apr 2019",
                 "location": "Waterloo, ON, Canada",
                 "img": "",
@@ -335,8 +335,8 @@
             {
                 "title": "Machine Learning for Geospatial Data Workshop #2",
                 "subtitle": "UW Geospatial Club",
-                "body": "Run a workshop to teach 30+ students about basic ConvNN for image classification aerial imagery",
-                "date": " Feb 2019",
+                "body": "I taught more than 30 students how to train a computer to classify aerial images.",
+                "date": "Feb 2019",
                 "location": "University of Waterloo",
                 "img": "assets/imgs/ML_for_Geospatial_Data_2.png",
                 "url": "https://www.kaggle.com/jcarrillo/machine-learning-for-geospatial-data-workshop-2a",
@@ -345,17 +345,17 @@
             {
                 "title": "Machine Learning for Geospatial Data Workshop #1",
                 "subtitle": "UW Geospatial Club",
-                "body": "Run a workshop to teach 30+ students about machine learning and data science using geospatial data",
-                "date": " Feb 2019",
+                "body": "I taught more than 30 students how to find patterns in location data with machine learning.",
+                "date": "Feb 2019",
                 "location": "University of Waterloo",
                 "img": "assets/imgs/ML_for_Geospatial_Data_1.png",
                 "url": "https://www.kaggle.com/jrmistry/uwgeo-club-ml-for-vector-geodata-workshop-1",
                 "tags": "card-blog card-volunteering card-data-science card-gis"
             },
             {
-                "title": "Present at SKI2019",
+                "title": "Research talk at SKI2019",
                 "subtitle": "Spatial Knowledge and Information Conference",
-                "body": "Attend and present my research at SKI2019 about visualizing GitHub government organizations on a world map",
+                "body": "I presented a world map that showed where government organizations on GitHub operate.",
                 "date": "Feb 2019",
                 "location": "Toronto, ON, Canada",
                 "img": "",
@@ -365,7 +365,7 @@
             {
                 "title": "Graduate Teaching Assistant",
                 "subtitle": "University of Waterloo",
-                "body": "Teaching undergraduate students 3rd year undergraduate Spatial Databases (GEOG 387)",
+                "body": "I helped teach a third-year course on databases that store locations and shapes.",
                 "date": "2017-18",
                 "location": "Waterloo, ON, Canada",
                 "img": "",
@@ -373,9 +373,9 @@
                 "tags": "card-work card-gis"
             },
             {
-                "title": "2nd Place in the ECCE App Challenge",
-                "subtitle": "Esri Canada Center of Excellence",
-                "body": "Built a web-app to visualize se level rise in City of Vancouver in 3D GIS",
+                "title": "Second place in the ECCE App Challenge",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
+                "body": "I built a web app that showed rising sea levels in Vancouver on a 3D map.",
                 "date": "Feb 2018",
                 "location": "Waterloo, ON, Canada",
                 "img": "assets/imgs/esricanada-ce.github.io_ecce-app-challenge-2018_Water3D_app_(iPad).png",
@@ -383,9 +383,9 @@
                 "tags": "card-projects card-gis"
             },
             {
-                "title": "2nd Place in the ECCE App Challenge",
-                "subtitle": "Esri Canada Center of Excellence",
-                "body": "Built a web-app to encourage users to take environmentally friendly commute options instead of driving a car",
+                "title": "Second place in the ECCE App Challenge",
+                "subtitle": "Esri Canada GIS Centres of Excellence",
+                "body": "I built a web app that helped people find alternatives to driving to work.",
                 "date": "Feb 2017",
                 "location": "Waterloo, ON, Canada",
                 "img": "assets/imgs/esricanada-ce.github.io_ecce-app-challenge-2017_Team_Earth_Link_app_(iPad).png",
@@ -395,7 +395,7 @@
             {
                 "title": "GIS Analyst",
                 "subtitle": "Esri Canada",
-                "body": "Worked in the Community Maps team to improve the Esri Inc World Topographic basemaps for Canadian communities",
+                "body": "I worked on the Community Maps team to improve maps of Canadian communities for Esri.",
                 "date": "Apr 2016",
                 "location": "Toronto, ON, Canada",
                 "img": "",
@@ -405,7 +405,7 @@
             {
                 "title": "Junior Land Use Change Analyst",
                 "subtitle": "Environment Canada",
-                "body": "Worked with physical scientist Shari Hayne to maintain and update Canadian peat extraction greenhouse gas estimates",
+                "body": "I helped update estimates of greenhouse gas emissions from peat extraction in Canada.",
                 "date": "Aug 2015",
                 "location": "Gatineau, QC, Canada",
                 "img": "",
@@ -415,7 +415,7 @@
             {
                 "title": "Library Systems Technician",
                 "subtitle": "University of Waterloo",
-                "body": "Worked for the University's Library Technologies and Facilities Section to provide multi-tear I.T. support to 100+ staff",
+                "body": "I provided technical support for more than 100 university library staff members.",
                 "date": "Dec 2014",
                 "location": "Waterloo, ON, Canada",
                 "img": "",
@@ -425,7 +425,7 @@
             {
                 "title": "Desktop Support Technician",
                 "subtitle": "Atomic Energy of Canada Limited (AECL)",
-                "body": "Worked in the I.T. department to provide tear-1 customer service to 200+ staff",
+                "body": "I provided technical support for more than 200 employees.",
                 "date": "Apr 2014",
                 "location": "Chalk River, ON, Canada",
                 "img": "",
