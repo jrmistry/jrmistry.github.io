@@ -49,7 +49,7 @@ header a, nav a, .location { text-decoration: none; color: var(--text) }
 nav { position: sticky; top: var(--bar); align-self: start; padding: 43px 18px 30px 0; overflow: auto; height: calc(100dvh - var(--bar)); border-right: 1px solid var(--line) }
 nav h2 { font-size: 18px; letter-spacing: -.02em; padding: 0 12px; margin: 0 0 19px }
 nav h3 { font-size: 11.5px; letter-spacing: .105em; text-transform: uppercase; color: var(--muted); margin: 26px 12px 9px }
-nav a[data-icon] { display: flex; padding: 10px 12px; gap: 12px; border-radius: 7px; font-size: 15px; margin: 2px 0 }
+nav a[data-icon] { display: flex; line-height: 1.35; text-wrap: balance; padding: 10px 12px; gap: 12px; border-radius: 7px; font-size: 15px; margin: 2px 0 }
 nav a svg { color: var(--muted) }
 nav a:hover { text-decoration: none; background: #f6f8fc }
 nav a[aria-current] { background: var(--light); color: var(--blue); font-weight: 600 }
@@ -91,7 +91,17 @@ figure { min-width: 0 }
 canvas, .scene img { width: 100%; height: auto; display: block }
 .scene, #terrain { position: relative }
 .scene { user-select: none; -webkit-user-select: none }
-#outline, .vertices { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none }
+#outline, .vertices, .edges { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none }
+.edges .edge { position: absolute; height: 25px; min-height: 0; padding: 0; background: transparent !important; border: 0; cursor: move; touch-action: none; pointer-events: auto }
+.edge:hover, .edge:focus-visible { outline: 2px dashed white; outline-offset: -4px }
+#types { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); padding: 9px; gap: 4px; border-bottom: 1px solid var(--line) }
+#types button { padding: 7px 2px; border-color: transparent; font-size: 14px; line-height: 1.25 }
+#types button[aria-pressed=true] { border-color: #97b6e1 }
+#types span { display: flex; align-items: center; justify-content: center; gap: 6px }
+#types i { width: 16px; height: 6px; border-radius: 3px; box-shadow: inset 0 0 0 1px #0002 }
+#types small { margin-top: 4px; display: block; color: var(--muted); font-weight: 400; font-size: 12px }
+#editor .tools { gap: 5px; padding: 8px; justify-content: start }
+#editor .tools button { flex: auto; padding: 5px 7px; font-size: 13px }
 .scene .vertex { position: absolute; transform: translate(-50%,-50%); width: 38px; height: 38px; min-height: 0; border: none; padding: 0; pointer-events: auto; background: transparent; cursor: grab; touch-action: none }
 .vertex::after { content: ''; display: block; width: 11px; height: 11px; margin: auto; border-radius: 50%; border: 2px solid #114759; background: white; box-shadow: 0 0 0 1px #fff }
 .vertex:focus-visible::after, .vertex:hover::after { background: #43faff }
@@ -107,17 +117,36 @@ canvas, .scene img { width: 100%; height: auto; display: block }
 figcaption { margin-top: 8px; color: var(--muted); font-size: 13.5px; line-height: 1.45 }
 #views { gap: 3px }
 #views button { flex: 1; padding-inline: 4px; border-color: transparent }
-#regions button { position: absolute; transform: translate(-50%, -50%); font-size: 13px; padding: 4px 8px; min-height: 36px; box-shadow: 0 1px 5px #0e305b38 }
-.roof-photo { background: url(house.webp) 50% 36% / cover; padding: 9% 0; display: grid; place-items: center }
-#panels { width: 53%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; transform: rotate(5deg) translateY(-5%) }
-#panels button { aspect-ratio: 1.24; min-height: 0; padding: 0; border-radius: 3px; color: white; background: repeating-linear-gradient(90deg, transparent 0 23%, #fff3 23% 25%),repeating-linear-gradient(0deg,#0c2854 0 23%,#244374 23% 25%); border: 2px solid white; text-shadow: 1px 1px 4px #000; }
-#panels button[aria-pressed=true] { background-color: #117485; border-color: #5effff; box-shadow: inset 0 0 0 2px cyan }
-.chart-title { padding: 14px 18px 2px; font-weight: 600; font-size: 15px }
-#readings { display: flex; padding: 8px 14px 14px; text-align: center; font-size: 13px; align-items: end; gap: 5px }
-#readings span { flex: 1 }
-#readings i { margin: 3px auto; width: 62%; background: #167e86; border-radius: 4px 4px 0 0; display: block }
+#regions { position: relative; aspect-ratio: 3/2; background: #f3f8fd url(states.svg) center / 95% auto no-repeat }
+#regions button { position: absolute; transform: translate(-50%, calc(-100% - 15px)); font-size: 13px; padding: 4px 8px; min-height: 36px; box-shadow: 0 1px 5px #0e305b38 }
+#regions button::after { content: ''; position: absolute; width: 2px; height: 15px; top: 100%; background: #142d53; left: 50% }
+#regions button[data-state=California] { transform: translate(-15%, 21px) }
+#regions button[data-state=California]::after { left: 15%; top: auto; bottom: 100%; height: 21px }
+.panel-nav { display: none }
+.roof-photo { position: relative; width: 100%; aspect-ratio: 980/425; overflow: hidden }
+/* Fixed crop of the 1536 × 1024 image. Array center (625,519) stays on the lower main face. */
+.roof-photo::before { content: ''; position: absolute; width: 156.7347%; aspect-ratio: 3/2; left: -15.3061%; top: -69.4118%; background: url(house.webp) center / 100% 100% }
+#panels { position: absolute; left: 48.4694%; top: 52.7059%; transform: translate(-50%,-50%) rotate(4.85deg); display: grid; grid-template-columns: repeat(8,1fr); gap: .94%; width: 54.18%; aspect-ratio: 531/112 }
+#panels button { display: grid; place-items: center; padding: 0; min-width: 0; min-height: 0; border-radius: 2px; border: 1px solid #fff9; background-image: repeating-linear-gradient(90deg, transparent 0 22%, #12233344 22% 25%),repeating-linear-gradient(0deg,transparent 0 11%,#fff5 11% 12.5%); box-shadow: 1px 2px 4px #0a1d37ad }
+#panels button[aria-pressed=true] { border-color: white; outline: 2px solid white; outline-offset: 0; z-index: 1 }
+#panels button:focus-visible { outline: 3px solid #ff9227; z-index: 2 }
+#panels span { display: grid; place-items: center; border-radius: 50%; width: 1.55em; height: 1.55em; font-size: clamp(10px,1.1vw,14px); background: #122038ed; color: white }
+#panels button[aria-pressed=true] span { color: #172034; background: white }
+.chart-title, .year h3 { padding: 14px 14px 2px; font-size: 15px; font-weight: 600; color: var(--ink); letter-spacing: -.015em }
+#readings { display: flex; padding: 8px 12px; gap: 4px }
+#readings button { display: flex; justify-content: flex-end; flex-direction: column; flex: 1; align-items: center; font-size: 13px; padding: 5px 0; border-color: transparent; font-variant-numeric: tabular-nums }
+#readings i { margin: 3px auto; width: 61%; border-radius: 4px 4px 0 0; border: 1px solid #0001 }
+.scale, #calendar { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); padding: 3px 15px 12px }
+.scale i { height: 8px; flex: 1; border-radius: 5px; background: linear-gradient(90deg,#440154,#482475,#414487,#355f8d,#2a788e,#21918c,#22a884,#44bf70,#7ad151,#bddf26,#fde725) }
+.year { border-top: 1px solid var(--line) }
+#annual { display: block; margin: 10px 12px 0; width: calc(100% - 24px); height: 178px; font-size: 12px; fill: var(--muted) }
+#calendar { display: grid; grid-template-columns: 1fr 1fr; padding-bottom: 16px; line-height: 1.35 }
+#calendar span { display: flex; align-items: center; gap: 6px }
+#calendar b { display: grid; place-items: center; font-weight: 500; border-radius: 50%; background: #334865; color: white; width: 20px; height: 20px; flex: none }
+.example-note { color: var(--muted); font-size: 15px }
+.notes img { width: 100%; height: auto; display: block; border-radius: 10px; margin-bottom: 15px }
 .notes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 45px; margin-top: 24px }
-.notes article { border-top: 1px solid var(--line); padding-top: 15px }
+
 .notes p { margin-top: 6px; font-size: 16px }
 dl { display: grid; grid-template-columns: max-content auto; gap: 8px 30px; font-size: 16px }
 dt { font-weight: 600 }
@@ -210,7 +239,7 @@ footer { font-size: 15px; color: var(--muted) }
   .tools button svg { width: 14px }
   .layers { bottom: 5px; left: 5px; padding: 4px 7px; min-height: 29px; font-size: 12px }
   .vertex::after { width: 9px; height: 9px }
-  #panels { width: 57% }
+
   #archive summary, #degrees > div { grid-template-columns: auto 1fr auto; gap: 2px 8px; padding-inline: 0 }
   #archive span, #degrees span { font-size: 13px }
   #archive strong, #degrees strong { grid-area: 2/1/3/3 }
@@ -225,4 +254,27 @@ footer { font-size: 15px; color: var(--muted) }
   .cell > summary { font-size: 11.5px }
   .social a { padding: 4px }
   .intro .lead { margin-top: 19px }
+}
+
+.frame { container-type: inline-size }
+@container (max-width: 435px) {
+  #editor .tools button svg { display: none }
+  #editor .tools button { font-size: 12px; padding-inline: 3px }
+  #editor .tools { padding: 6px 4px; gap: 3px }
+  #types { padding: 5px 3px; gap: 1px }
+  #types button { font-size: 12px }
+  #types span { gap: 3px }
+  #types small { font-size: 11px }
+  .panel-nav { display: flex; justify-content: space-between; gap: 8px; padding: 8px 10px 0 }
+  .panel-nav button { flex: 1; font-size: 13px; padding: 4px 2px }
+  .scene .vertex { width: 24px; height: 24px }
+  .edges .edge { height: 24px }
+  #types i { width: 12px }
+  #calendar { padding-inline: 9px; font-size: 11.5px; gap: 6px }
+  #regions button { padding-inline: 5px; font-size: 12px }
+  .chart-title, .year h3 { font-size: 14px; padding-inline: 10px }
+}
+@container (max-width: 370px) {
+  #calendar { grid-template-columns: 1fr }
+  #types small { font-size: 10.5px }
 }

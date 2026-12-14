@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jaydeep Mistry | Maps, data, and software</title>
-  <meta name="description" content="Explore Jaydeep Mistry’s work on roof labeling, computer-generated aerial images, U.S. elevation data, and solar monitoring in an interactive notebook.">
+  <meta name="description" content="Explore Jaydeep Mistry’s work on roof annotation, computer-generated aerial images, U.S. elevation data, and solar monitoring in an interactive notebook.">
   <link rel="icon" href="assets/orbit.svg">
   <link rel="stylesheet" href="assets/notebook.css">
   <script defer src="assets/notebook.js"></script>
   <script defer src="assets/examples.js"></script>
+  <script defer src="assets/annotation.js"></script>
+  <script defer src="assets/elevation.js"></script>
+  <script defer src="assets/solar.js"></script>
 </head>
 <body>
   <a class="skip" href="#cell-description">Skip to the notebook</a>
@@ -27,13 +30,13 @@
       <h2 data-icon="list">Contents</h2>
       <a href="#cell-description" data-icon="person" aria-current="location">About me</a>
       <h3>Featured work</h3>
-      <a href="#roof-labeling" data-icon="shape">Roof labeling</a>
-      <a href="#aerial-imagery" data-icon="image">Synthetic imagery</a>
-      <a href="#elevation" data-icon="layers">U.S. elevation data</a>
-      <a href="#solar" data-icon="sun">Solar monitoring</a>
-      <a href="#other-work" data-icon="grid">More projects</a>
+      <a href="#roof-labeling" data-icon="shape">Roof Annotation App</a>
+      <a href="#aerial-imagery" data-icon="image">Synthetic Aerial Images Production</a>
+      <a href="#elevation" data-icon="layers">U.S. Elevation Data API</a>
+      <a href="#solar" data-icon="sun">Solar Panel Monitoring</a>
+      <a href="#other-work" data-icon="grid">More Projects at Artemis Power</a>
       <h3>Background</h3>
-      <a href="#cell-skills" data-icon="code">Skills &amp; location</a>
+      <a href="#cell-skills" data-icon="code">Skills &amp; Location</a>
       <a href="#cell-experiences" data-icon="brief">Experience</a>
       <a href="#cell-education" data-icon="cap">Education</a>
       <a href="#cell-contact" data-icon="mail">Contact</a>
@@ -53,20 +56,24 @@
       </details>
 
       <details class="cell" id="roof-labeling" open>
-        <summary><code>jaydeep.<em>show_project</em>(<s>"roof_labeling"</s>)</code></summary>
+        <summary><code>jaydeep.<em>show_project</em>(<s>"roof_annotation"</s>)</code></summary>
         <div class="output project">
-          <h2>Roof labeling app</h2>
+          <h2>Roof Annotation App</h2>
           <figure id="editor">
             <div class="frame">
               <div class="scene" id="roof-scene">
                 <img src="assets/house.webp" width="1536" height="1024" alt="Overhead view of a fictional house with an L-shaped roof">
                 <svg viewBox="0 0 1000 667" aria-hidden="true" id="outline"></svg>
+                <div class="edges"></div>
                 <div class="vertices"></div>
-                <button class="layers" aria-pressed="true" data-icon="layers">Outline</button>
+                <button class="layers" aria-pressed="true" data-icon="layers">Edges</button>
               </div>
+              <div id="types" role="group" aria-label="Edge type"></div>
               <div class="tools">
                 <button id="draw" data-icon="shape">Draw</button>
-                <button id="reset" data-icon="reset">Reset</button>
+                <button id="remove" disabled>Remove</button>
+                <button id="undo" data-icon="reset" disabled>Undo</button>
+                <button id="reset">Reset</button>
                 <button id="approve" class="primary" data-icon="tick">Approve</button>
               </div>
             </div>
@@ -88,13 +95,13 @@
       <details class="cell" id="aerial-imagery" open>
         <summary><code>jaydeep.<em>show_project</em>(<s>"synthetic_imagery"</s>)</code></summary>
         <div class="output project">
-          <h2>Synthetic aerial images</h2>
+          <h2>Synthetic Aerial Images Production</h2>
           <figure>
             <div class="frame">
               <canvas id="district" width="1200" height="800" role="img" aria-label="Fictional neighborhood with houses, gardens, and streets"></canvas>
               <div class="tools">
                 <button id="generate" data-icon="reset">Generate</button>
-                <button id="labels" aria-pressed="false" data-icon="layers">Roof labels</button>
+                <button id="labels" aria-pressed="false" data-icon="layers">Roof Labels</button>
               </div>
             </div>
             <figcaption id="district-help" aria-live="polite"></figcaption>
@@ -114,18 +121,18 @@
       <details class="cell" id="elevation" open>
         <summary><code>jaydeep.<em>show_project</em>(<s>"us_elevation"</s>)</code></summary>
         <div class="output project">
-          <h2>U.S. elevation data</h2>
+          <h2>U.S. Elevation Data API</h2>
           <figure>
             <div class="frame">
               <div id="terrain">
                 <canvas id="heights" width="1200" height="800" role="img" aria-label="Illustration of laser measurements across a roof and the surrounding ground"></canvas>
-                <div id="regions" role="group" aria-label="Select an example region"></div>
+                <div id="regions" hidden role="group" aria-label="Choose a state"></div>
               </div>
               <div class="tools" id="views" role="group" aria-label="Elevation view">
                 <button aria-pressed="false">Map</button>
-                <button aria-pressed="true">Points</button>
+                <button aria-pressed="false">Points</button>
                 <button aria-pressed="false">Ground</button>
-                <button aria-pressed="false">Surface</button>
+                <button aria-pressed="true">Surface</button>
               </div>
             </div>
             <figcaption aria-live="polite" id="elevation-help"></figcaption>
@@ -146,18 +153,26 @@
       <details class="cell" id="solar" open>
         <summary><code>jaydeep.<em>show_project</em>(<s>"solar_monitoring"</s>)</code></summary>
         <div class="output project">
-          <h2>Solar panel monitoring</h2>
+          <h2>Solar Panel Monitoring</h2>
           <figure>
             <div class="frame solar-frame">
               <div class="roof-photo"><div id="panels" role="group" aria-label="Choose a solar panel"></div></div>
+              <div class="panel-nav"><button id="previous-panel">← Previous panel</button><button id="next-panel">Next panel →</button></div>
               <div class="chart-title" aria-live="polite"></div>
-              <div id="readings"></div>
+              <div id="readings" role="group" aria-label="Select a season"></div>
+              <div class="scale"><span>0</span><i></i><span>65 kWh per month</span></div>
+              <div class="year">
+                <h3 id="year-title"></h3>
+                <svg id="annual" role="img" aria-labelledby="year-title" aria-describedby="calendar"></svg>
+                <div id="calendar"></div>
+              </div>
             </div>
-            <figcaption>Example readings in kilowatt-hours (kWh), a unit of energy.</figcaption>
+            <figcaption>These sample readings use kilowatt-hours (kWh), a unit of energy. Dates use Toronto time.</figcaption>
           </figure>
           <div class="story">
             <p>A solar system can look healthy even when one panel produces less electricity than the others. I wrote software that collects individual panel readings from monitoring websites.</p>
             <p>I compared past readings from three platforms with our records. I built a dashboard to show how solar output changes with the seasons.</p>
+            <p>Choose a panel to see its daily output. Select a season to compare all eight panels by color.</p>
             <details class="technical">
               <summary>How I built it</summary>
               <p>I programmed a browser to read each panel’s output. I combined those readings with site totals from an API. Collecting data from web pages this way is called web scraping.</p>
@@ -170,12 +185,13 @@
       <details class="cell" id="other-work" open>
         <summary><code>jaydeep.<em>more_projects</em>()</code></summary>
         <div class="output">
-          <h2>More projects at Artemis Power</h2>
+          <h2>More Projects at Artemis Power</h2>
+          <p class="example-note">I made these illustrations with AI and fictional examples.</p>
           <div class="notes">
-            <article><h3 data-icon="home">3D roof models</h3><p>I tested how to turn the outline of a building into a roof model. I used height measurements to place the ridges and excluded nearby trees.</p></article>
-            <article><h3 data-icon="image">Drone imagery</h3><p>I tested whether drone images lined up with known points on the ground. I added a way to reject images that missed part of a property.</p></article>
-            <article><h3 data-icon="layers">Map alignment</h3><p>I compared aerial photos and elevation data at 21 sites. I measured how far the same roof edge appeared to move when I switched views.</p></article>
-            <article><h3 data-icon="chart">Team reports</h3><p>I built reports that separate the number of images people labeled from the number they reviewed. Team leads can compare the results each week.</p></article>
+            <article><img loading="lazy" width="960" height="640" src="assets/model.webp" alt="A roof plan, wireframe, and finished roof"><h3 data-icon="home">3D Roof Models</h3><p>I tested how to turn the outline of a building into a roof model. I used height measurements to place the ridges and excluded nearby trees.</p></article>
+            <article><img loading="lazy" width="960" height="640" src="assets/drone.webp" alt="Overlapping aerial photographs from a drone survey"><h3 data-icon="image">Drone Imagery</h3><p>I tested whether drone images lined up with known points on the ground. I added a way to reject images that missed part of a property.</p></article>
+            <article><img loading="lazy" width="960" height="640" src="assets/alignment.webp" alt="Matching points on two maps of a neighborhood"><h3 data-icon="layers">Map Alignment</h3><p>I compared aerial photos and elevation data at 21 sites. I measured how far the same roof edge appeared to move when I switched views.</p></article>
+            <article><img loading="lazy" width="960" height="640" src="assets/report.webp" alt="A sample report with charts comparing weekly work"><h3 data-icon="chart">Team Reports</h3><p>I built reports that separate the number of images people labeled from the number they reviewed. Team leads can compare the results each week.</p></article>
           </div>
         </div>
       </details>
@@ -183,12 +199,15 @@
       <details class="cell" id="cell-skills" open>
         <summary><code>jaydeep.<em>skills</em>()</code></summary>
         <div class="output" id="cell-location">
-          <h2>Skills &amp; location</h2>
+          <h2>Skills &amp; Location</h2>
           <p data-icon="pin">Toronto, Ontario, Canada · Remote</p>
           <dl>
-            <dt>Data engineering</dt><dd>Python, pandas, AWS, FME</dd>
-            <dt>Mapping</dt><dd>ArcGIS, GeoPandas, spatial databases</dd>
-            <dt>Web development</dt><dd>Interactive maps, dashboards, APIs</dd>
+            <dt>AI tools</dt><dd>ChatGPT, Claude</dd>
+            <dt>Data engineering</dt><dd>Python, pandas, DuckDB, AWS, FME</dd>
+            <dt>Mapping</dt><dd>ArcGIS, GeoPandas, RustGIS, OpenStreetMap, spatial databases</dd>
+            <dt>Imagery and elevation</dt><dd>LiDAR data, Nearmap aerial imagery, Google Solar data</dd>
+            <dt>Development and deployment</dt><dd>Rust, Docker, Vercel, APIs, interactive web applications</dd>
+            <dt>Project management</dt><dd>Linear, GitHub</dd>
           </dl>
         </div>
       </details>
@@ -223,6 +242,7 @@
         <summary><code>jaydeep.website.<em>info</em>()</code></summary>
         <footer class="output">
           <p>I designed this site to look like a <a href="https://jupyter.org/">Jupyter Notebook</a>. It does not run Python code. I created these examples for this site with fictional properties and sample data.</p>
+          <p>Map boundaries from the U.S. Census Bureau via <a href="https://github.com/topojson/us-atlas">US Atlas</a>. Seasonal dates from the <a href="https://aa.usno.navy.mil/data/Earth_Seasons">U.S. Naval Observatory</a>.</p>
           <p>© Jaydeep Mistry · <a href="https://github.com/jrmistry/jrmistry.github.io/">GitHub Pages</a></p>
         </footer>
       </details>
