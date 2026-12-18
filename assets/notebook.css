@@ -74,7 +74,18 @@ details[open] > summary::after { transform: rotate(45deg) translate(-2px,-2px) }
 .intro { display: grid; align-items: center; grid-template-columns: 61% 39%; min-height: 260px }
 .intro .lead { text-wrap: balance; font-size: clamp(21px,1.7vw,26px); letter-spacing: -.025em; font-weight: 500; color: var(--ink); line-height: 1.32; max-width: 36ch; margin-top: 13px }
 .intro p { max-width: 56ch }
-.location { font-size: 15px; margin-top: 17px; color: var(--muted) }
+.intro-links { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 24px; margin-top: 14px; font-size: 15px }
+.location { color: var(--muted); min-height: 44px }
+.badge-link { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none }
+.credential { display: flex; align-items: center; gap: 21px; width: fit-content; margin: 20px 0; color: var(--muted); font-size: 15px; text-decoration: none }
+.credential img { width: clamp(74px, 15vw, 108px); height: auto; flex: none }
+.credential strong { display: block; font-size: 19px; line-height: 1.28; margin-bottom: 5px }
+.credential-date { display: inline-block }
+.credential-date::before { content: ' · ' }
+.credential:hover { text-decoration: none; color: var(--muted) }
+.view-certificate { display: block; margin-top: 6px; color: var(--blue); font-weight: 600 }
+.credential:hover .view-certificate { text-decoration: underline }
+.visually-hidden { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); white-space: nowrap; overflow: hidden }
 .location svg, #cell-location svg, .notes svg { color: var(--blue) }
 .portrait { position: relative; display: grid; place-items: center; height: 100%; isolation: isolate }
 .portrait img { width: min(62%,222px); height: auto; border-radius: 50%; border: 6px solid white; box-shadow: 0 0 0 1px #d9e0ea,0 8px 22px #152e5314 }
@@ -231,7 +242,11 @@ footer { font-size: 15px; color: var(--muted) }
   .portrait img { width: 90%; border: 3px solid white }
   .portrait svg { width: 140% }
   .intro .lead { font-size: 20px; margin-top: 22px }
-  .location { margin-top: 11px; font-size: 14px }
+  .intro-links { margin-top: 5px; font-size: 14px }
+  .credential { gap: 14px; font-size: 14px; align-items: flex-start }
+  .credential strong { font-size: 17px }
+  .credential-date { display: block }
+  .credential-date::before { content: none }
   .notes { display: block }
   .notes article { margin-top: 16px }
   .tools { padding: 8px; gap: 4px }
