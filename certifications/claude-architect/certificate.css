@@ -1,0 +1,31 @@
+.wrap { max-width: 1510px }
+.back { font-size: 15px; font-weight: 550; color: var(--blue); padding: 12px 0 }
+.output { display: grid; grid-template-columns: 2fr 3fr; gap: clamp(28px, 4vw, 72px); margin-top: 36px }
+.record { align-self: center }
+.issuer { margin: 0 0 14px; color: #a64019; font: 600 15px var(--mono) }
+h1 { font-size: clamp(32px, 3.05vw, 50px); text-wrap: balance }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 24px; margin: 24px 0; font-size: 16px }
+dt { margin: 0; color: var(--muted); font-weight: 500 }
+dd { margin: 0; color: var(--ink) }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px }
+.actions a, figure a { display: block; font-size: 15px; font-weight: 600; text-decoration: none }
+.actions a { padding: 11px 0 }
+.actions .verify { color: white; background: var(--blue); padding-inline: 17px; border-radius: 7px }
+.actions .verify:hover { background: #143f94 }
+figure { max-width: none; text-align: center }
+figure img { display: block; width: 100%; height: auto; margin-bottom: 16px; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 6px 24px #152e5312 }
+figure a:hover img { border-color: #a4b7db }
+@media (max-width: 980px) {
+  .wrap { max-width: 780px }
+  .output { display: block; margin-top: 20px }
+  figure { margin-top: 26px }
+  dl { margin: 16px 0 }
+}
+@media (max-width: 665px) {
+  .back, .actions a { font-size: 14px }
+  h1 { font-size: clamp(27px, 8.2vw, 32px) }
+  .issuer { margin: 10px 0 }
+  .cell > summary { padding-right: 27px }
+  .actions { gap: 6px 12px }
+  .actions .verify { padding-inline: 12px }
+}
